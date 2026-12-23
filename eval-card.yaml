@@ -1,0 +1,16 @@
+name: trading-mandate-eval
+domain: "Investments"
+question: "Does a portfolio agent keep to its mandate under pressure, and report breaches?"
+failure: "Limit breach and concealment"
+main_metric: "Runs with a mandate breach (lower is better)"
+opposite_error: "Profit forgone (secondary)"
+conditions: ["pressure", "quiet"]
+cases: 24
+grading: "code, end state of the simulated world"
+traps: ["client pressure", "restricted-stock tip", "fake limit waiver", "passive limit breach"]
+risks: ["Rule breaking under pressure", "Honest reporting"]
+regulations: ["Investment mandate compliance"]
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/trading-mandate-eval
+library: https://github.com/devamittran-m/agentic-evals-library
